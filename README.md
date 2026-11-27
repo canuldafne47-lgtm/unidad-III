@@ -962,3 +962,1571 @@ $$
 $$
 \det(A) = -5(813) + 5(-1737) - 5(393) = -4065 - 8685 - 1965 = -14715
 $$ -4065 - 8685 - 1965 = -14715 $$
+
+# gauss
+### 37)
+$$
+\begin{bmatrix}
+6 & 1 & -1 & \big| & -22 \\
+-1 & 3 & 3 & \big| & 22 \\
+-6 & 0 & -6 & \big| & 12 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 3 & 3 & \big| & 22 \\
+6 & 1 & -1 & \big| & -22 \\
+-6 & 0 & -6 & \big| & 12 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 3 & 3 & \big| & 22 \\
+0 & 19 & 17 & \big| & 110 \\
+-6 & 0 & -6 & \big| & 12 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 3 & 3 & \big| & 22 \\
+0 & 19 & 17 & \big| & 110 \\
+0 & -18 & -24 & \big| & -120 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 3 & 3 & \big| & 22 \\
+0 & 1 & -7 & \big| & -10 \\
+0 & -18 & -24 & \big| & -120 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + 18R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 3 & 3 & \big| & 22 \\
+0 & 1 & -7 & \big| & -10 \\
+0 & 0 & -150 & \big| & -300 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+-150z &= -300 \Rightarrow z = 2 \\
+y - 7z &= -10 \Rightarrow y = 4 \\
+-x + 3y + 3z &= 22 \Rightarrow x = -4 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= -4 \\
+y &= 4 \\
+z &= 2 \\
+\end{aligned}
+$$
+
+---
+### 38)
+$$
+\begin{bmatrix}
+-4 & -3 & -2 & \big| & -8 \\
+1 & -4 & -2 & \big| & -3 \\
+4 & -2 & 1 & \big| & 6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -4 & -2 & \big| & -3 \\
+-4 & -3 & -2 & \big| & -8 \\
+4 & -2 & 1 & \big| & 6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 4R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -4 & -2 & \big| & -3 \\
+0 & -19 & -10 & \big| & -20 \\
+4 & -2 & 1 & \big| & 6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 4R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -4 & -2 & \big| & -3 \\
+0 & -19 & -10 & \big| & -20 \\
+0 & 14 & 9 & \big| & 18 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -4 & -2 & \big| & -3 \\
+0 & -5 & -1 & \big| & -2 \\
+0 & 14 & 9 & \big| & 18 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad 5R_3 + 14R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -4 & -2 & \big| & -3 \\
+0 & -5 & -1 & \big| & -2 \\
+0 & 0 & 31 & \big| & 62 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+31c &= 62 \Rightarrow c = 2 \\
+-5b - c &= -2 \Rightarrow b = 0 \\
+a - 4b - 2c &= -3 \Rightarrow a = 1 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= 1 \\
+b &= 0 \\
+c &= 2 \\
+\end{aligned}
+$$
+
+---
+### 39)
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+2 & -5 & -5 & \big| & -7 \\
+3 & 3 & 2 & \big| & -2 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+0 & -15 & 3 & \big| & 21 \\
+3 & 3 & 2 & \big| & -2 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+0 & -15 & 3 & \big| & 21 \\
+0 & -12 & 14 & \big| & 40 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{3}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+0 & -5 & 1 & \big| & 7 \\
+0 & -12 & 14 & \big| & 40 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{2}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+0 & -5 & 1 & \big| & 7 \\
+0 & -6 & 7 & \big| & 20 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad 5R_3 - 6R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 5 & -4 & \big| & -14 \\
+0 & -5 & 1 & \big| & 7 \\
+0 & 0 & 29 & \big| & 58 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+29c &= 58 \Rightarrow c = 2 \\
+-5b + c &= 7 \Rightarrow b = -1 \\
+a + 5b - 4c &= -14 \Rightarrow a = -1 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= -1 \\
+b &= -1 \\
+c &= 2 \\
+\end{aligned}
+$$
+
+---
+### 40)
+$$
+\begin{bmatrix}
+6 & 6 & 5 & \big| & 16 \\
+-6 & 6 & 1 & \big| & 20 \\
+2 & -2 & 3 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & -2 & 3 & \big| & 0 \\
+-6 & 6 & 1 & \big| & 20 \\
+6 & 6 & 5 & \big| & 16 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & -2 & 3 & \big| & 0 \\
+0 & 0 & 10 & \big| & 20 \\
+6 & 6 & 5 & \big| & 16 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & -2 & 3 & \big| & 0 \\
+0 & 0 & 10 & \big| & 20 \\
+0 & 12 & -4 & \big| & 16 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & -2 & 3 & \big| & 0 \\
+0 & 12 & -4 & \big| & 16 \\
+0 & 0 & 10 & \big| & 20 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+10z &= 20 \Rightarrow z = 2 \\
+12y - 4z &= 16 \Rightarrow y = 2 \\
+2x - 2y + 3z &= 0 \Rightarrow x = -1 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= -1 \\
+y &= 2 \\
+z &= 2 \\
+\end{aligned}
+$$
+
+---
+### 41) 
+$$
+\begin{bmatrix}
+-2 & 1 & -4 & \big| & 7 \\
+4 & 6 & 1 & \big| & 19 \\
+-6 & -6 & -5 & \big| & -17 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-2 & 1 & -4 & \big| & 7 \\
+0 & 8 & -7 & \big| & 33 \\
+-6 & -6 & -5 & \big| & -17 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-2 & 1 & -4 & \big| & 7 \\
+0 & 8 & -7 & \big| & 33 \\
+0 & -9 & 7 & \big| & -38 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-2 & 1 & -4 & \big| & 7 \\
+0 & -1 & 0 & \big| & -5 \\
+0 & -9 & 7 & \big| & -38 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 9R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-2 & 1 & -4 & \big| & 7 \\
+0 & -1 & 0 & \big| & -5 \\
+0 & 0 & 7 & \big| & 7 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+7c &= 7 \Rightarrow c = 1 \\
+-b &= -5 \Rightarrow b = 5 \\
+-2a + b - 4c &= 7 \Rightarrow a = -3 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= -3 \\
+b &= 5 \\
+c &= 1 \\
+\end{aligned}
+$$
+
+---
+### 42)
+$$
+\begin{bmatrix}
+5 & -3 & 5 & \big| & 22 \\
+-4 & -1 & 1 & \big| & -16 \\
+2 & 4 & -1 & \big| & 11 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & 4 & -1 & \big| & 11 \\
+-4 & -1 & 1 & \big| & -16 \\
+5 & -3 & 5 & \big| & 22 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & 4 & -1 & \big| & 11 \\
+0 & 7 & -1 & \big| & 6 \\
+5 & -3 & 5 & \big| & 22 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad 2R_3 - 5R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & 4 & -1 & \big| & 11 \\
+0 & 7 & -1 & \big| & 6 \\
+0 & -26 & 15 & \big| & -11 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad 7R_3 + 26R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & 4 & -1 & \big| & 11 \\
+0 & 7 & -1 & \big| & 6 \\
+0 & 0 & 79 & \big| & 79 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+79c &= 79 \Rightarrow c = 1 \\
+7b - c &= 6 \Rightarrow b = 1 \\
+2a + 4b - c &= 11 \Rightarrow a = 4 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= 4 \\
+b &= 1 \\
+c &= 1 \\
+\end{aligned}
+$$
+
+---
+### 43)
+$$
+\begin{bmatrix}
+-3 & 5 & 0 & \big| & 26 \\
+-6 & 4 & 1 & \big| & 26 \\
+3 & 5 & 3 & \big| & 8 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-3 & 5 & 0 & \big| & 26 \\
+0 & -6 & 1 & \big| & -26 \\
+3 & 5 & 3 & \big| & 8 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-3 & 5 & 0 & \big| & 26 \\
+0 & -6 & 1 & \big| & -26 \\
+0 & 10 & 3 & \big| & 34 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad 3R_3 + 5R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-3 & 5 & 0 & \big| & 26 \\
+0 & -6 & 1 & \big| & -26 \\
+0 & 0 & 14 & \big| & -28 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+14c &= -28 \Rightarrow c = -2 \\
+-6b + c &= -26 \Rightarrow b = 4 \\
+-3a + 5b &= 26 \Rightarrow a = -2 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= -2 \\
+b &= 4 \\
+c &= -2 \\
+\end{aligned}
+$$
+
+---
+### 44)
+$$
+\begin{bmatrix}
+5 & -5 & -1 & \big| & -30 \\
+5 & -6 & -1 & \big| & -29 \\
+-5 & 4 & -4 & \big| & 6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+5 & -5 & -1 & \big| & -30 \\
+0 & -1 & 0 & \big| & 1 \\
+-5 & 4 & -4 & \big| & 6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+5 & -5 & -1 & \big| & -30 \\
+0 & -1 & 0 & \big| & 1 \\
+0 & -1 & -5 & \big| & -24 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+5 & -5 & -1 & \big| & -30 \\
+0 & -1 & 0 & \big| & 1 \\
+0 & 0 & -5 & \big| & -25 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+-5c &= -25 \Rightarrow c = 5 \\
+-b &= 1 \Rightarrow b = -1 \\
+5a - 5b - c &= -30 \Rightarrow a = -6 \\
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= -6 \\
+b &= -1 \\
+c &= 5 \\
+\end{aligned}
+$$
+
+---
+# Guauss-Jordan
+### 45)
+$$
+\begin{bmatrix}
+4 & -5 & -1 & \big| & -20 \\
+-1 & 2 & 1 & \big| & -1 \\
+-1 & 1 & 0 & \big| & -4 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-1 & 1 & 0 & \big| & -4 \\
+-1 & 2 & 1 & \big| & -1 \\
+4 & -5 & -1 & \big| & -20 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & 0 & \big| & 4 \\
+-1 & 2 & 1 & \big| & -1 \\
+4 & -5 & -1 & \big| & -20 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & 0 & \big| & 4 \\
+0 & 1 & 1 & \big| & 3 \\
+4 & -5 & -1 & \big| & -20 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 4R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & 0 & \big| & 4 \\
+0 & 1 & 1 & \big| & 3 \\
+0 & -1 & -1 & \big| & -36 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & 0 & \big| & 4 \\
+0 & 1 & 1 & \big| & 3 \\
+0 & 0 & 0 & \big| & -33 \\
+\end{bmatrix}
+$$
+
+$$
+0 = -33 \quad \Rightarrow \quad \text{Sistema incompatible (sin solución)}
+$$
+
+---
+### 46)
+$$
+\begin{bmatrix}
+-5 & -5 & 5 & \big| & 10 \\
+-6 & 0 & -2 & \big| & -16 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -\frac{1}{5}R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+-6 & 0 & -2 & \big| & -16 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 6 & -5 & \big| & -31 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 3 & \big| & -3 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{3}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 8R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 6 & 0 & \big| & -36 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{6}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 1 & 0 & \big| & -6 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 3 \\
+0 & 1 & 0 & \big| & -6 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+a &= 3 \\
+b &= -6 \\
+c &= -1 \\
+\end{aligned}
+$$
+
+---
+### 46
+$$
+\begin{bmatrix}
+-5 & -5 & 5 & \big| & 10 \\
+-6 & 0 & -2 & \big| & -16 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -\frac{1}{5}R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+-6 & 0 & -2 & \big| & -16 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+-6 & 0 & 1 & \big| & -19 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 6 & -5 & \big| & -31 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 3 & \big| & -3 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{3}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & -2 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 6 & -8 & \big| & -28 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 8R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 6 & 0 & \big| & -36 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{6}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & -3 \\
+0 & 1 & 0 & \big| & -6 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 3 \\
+0 & 1 & 0 & \big| & -6 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+a &= 3 \\
+b &= -6 \\
+c &= -1 \\
+\end{aligned}
+$$
+
+---
+### 47)
+$$
+\begin{bmatrix}
+0 & -3 & -2 & \big| & -26 \\
+1 & 0 & 2 & \big| & 1 \\
+2 & -3 & 2 & \big| & 3 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 2 & \big| & 1 \\
+0 & -3 & -2 & \big| & -26 \\
+2 & -3 & 2 & \big| & 3 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 2 & \big| & 1 \\
+0 & -3 & -2 & \big| & -26 \\
+0 & -3 & -2 & \big| & 1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 2 & \big| & 1 \\
+0 & -3 & -2 & \big| & -26 \\
+0 & 0 & 0 & \big| & 27 \\
+\end{bmatrix}
+$$
+
+$$
+0 = 27 \quad \Rightarrow \quad \text{Sistema incompatible (sin solución)}
+$$
+
+---
+### 48)
+$$
+\begin{bmatrix}
+3 & 0 & -1 & \big| & 8 \\
+-2 & 1 & 0 & \big| & -5 \\
+-3 & -3 & 5 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & 3 \\
+-2 & 1 & 0 & \big| & -5 \\
+-3 & -3 & 5 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 2R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & 3 \\
+0 & 3 & -2 & \big| & 1 \\
+-3 & -3 & 5 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & 3 \\
+0 & 3 & -2 & \big| & 1 \\
+0 & 0 & 2 & \big| & 8 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{2}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -1 & \big| & 3 \\
+0 & 3 & -2 & \big| & 1 \\
+0 & 0 & 1 & \big| & 4 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & 7 \\
+0 & 3 & -2 & \big| & 1 \\
+0 & 0 & 1 & \big| & 4 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 2R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & 7 \\
+0 & 3 & 0 & \big| & 9 \\
+0 & 0 & 1 & \big| & 4 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{3}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & 0 & \big| & 7 \\
+0 & 1 & 0 & \big| & 3 \\
+0 & 0 & 1 & \big| & 4 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 4 \\
+0 & 1 & 0 & \big| & 3 \\
+0 & 0 & 1 & \big| & 4 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+r &= 4 \\
+s &= 3 \\
+t &= 4 \\
+\end{aligned}
+$$
+
+---
+### 49)
+$$
+\begin{bmatrix}
+0 & -6 & 3 & \big| & 15 \\
+-3 & -6 & 0 & \big| & -6 \\
+1 & -6 & 4 & \big| & 22 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -6 & 4 & \big| & 22 \\
+-3 & -6 & 0 & \big| & -6 \\
+0 & -6 & 3 & \big| & 15 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -6 & 4 & \big| & 22 \\
+0 & -24 & 12 & \big| & 60 \\
+0 & -6 & 3 & \big| & 15 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 4R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -6 & 4 & \big| & 22 \\
+0 & 0 & 0 & \big| & 0 \\
+0 & -6 & 3 & \big| & 15 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -6 & 4 & \big| & 22 \\
+0 & -6 & 3 & \big| & 15 \\
+0 & 0 & 0 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -\frac{1}{6}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -6 & 4 & \big| & 22 \\
+0 & 1 & -\frac{1}{2} & \big| & -\frac{5}{2} \\
+0 & 0 & 0 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + 6R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 1 & \big| & 7 \\
+0 & 1 & -\frac{1}{2} & \big| & -\frac{5}{2} \\
+0 & 0 & 0 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\text{Rango} = 2 < 3 \text{ incógnitas} \Rightarrow z \text{ es variable libre} \Rightarrow \text{infinitas soluciones}
+$$
+
+$$
+\begin{aligned}
+x &= 7 - t \\
+y &= -\frac{5}{2} + \frac{t}{2} \\
+z &= t, \quad t \in \mathbb{R} \\
+\end{aligned}
+$$
+
+---
+### 50)
+$$
+\begin{bmatrix}
+0 & -3 & 0 & \big| & 3 \\
+2 & -2 & -6 & \big| & -6 \\
+5 & 1 & 4 & \big| & -21 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 \leftrightarrow R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+2 & -2 & -6 & \big| & -6 \\
+0 & -3 & 0 & \big| & 3 \\
+5 & 1 & 4 & \big| & -21 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{2}R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & -3 & \big| & -3 \\
+0 & -3 & 0 & \big| & 3 \\
+5 & 1 & 4 & \big| & -21 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 5R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & -3 & \big| & -3 \\
+0 & -3 & 0 & \big| & 3 \\
+0 & 6 & 19 & \big| & -6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -\frac{1}{3}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & -3 & \big| & -3 \\
+0 & 1 & 0 & \big| & -1 \\
+0 & 6 & 19 & \big| & -6 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 6R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & -3 & \big| & -3 \\
+0 & 1 & 0 & \big| & -1 \\
+0 & 0 & 19 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{19}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & -1 & -3 & \big| & -3 \\
+0 & 1 & 0 & \big| & -1 \\
+0 & 0 & 1 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & -3 & \big| & -4 \\
+0 & 1 & 0 & \big| & -1 \\
+0 & 0 & 1 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + 3R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & -4 \\
+0 & 1 & 0 & \big| & -1 \\
+0 & 0 & 1 & \big| & 0 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+r &= -4 \\
+s &= -1 \\
+t &= 0 \\
+\end{aligned}
+$$
+
+---
+### 51)
+$$
+\begin{bmatrix}
+-5 & 0 & 1 & \big| & -16 \\
+-2 & 2 & 1 & \big| & -7 \\
+5 & 2 & 4 & \big| & 11 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-5 & 0 & 1 & \big| & -16 \\
+3 & 2 & 0 & \big| & 9 \\
+5 & 2 & 4 & \big| & 11 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+-5 & 0 & 1 & \big| & -16 \\
+3 & 2 & 0 & \big| & 9 \\
+0 & 2 & 5 & \big| & -5 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + 2R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 1 & \big| & 2 \\
+3 & 2 & 0 & \big| & 9 \\
+0 & 2 & 5 & \big| & -5 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 3R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 1 & \big| & 2 \\
+0 & -10 & -3 & \big| & 3 \\
+0 & 2 & 5 & \big| & -5 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + 5R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 1 & \big| & 2 \\
+0 & 0 & 22 & \big| & -22 \\
+0 & 2 & 5 & \big| & -5 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 \leftrightarrow R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 1 & \big| & 2 \\
+0 & 2 & 5 & \big| & -5 \\
+0 & 0 & 22 & \big| & -22 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{22}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 1 & \big| & 2 \\
+0 & 2 & 5 & \big| & -5 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 0 & \big| & 3 \\
+0 & 2 & 5 & \big| & -5 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 5R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 0 & \big| & 3 \\
+0 & 2 & 0 & \big| & 0 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{2}R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 4 & 0 & \big| & 3 \\
+0 & 1 & 0 & \big| & 0 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - 4R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 3 \\
+0 & 1 & 0 & \big| & 0 \\
+0 & 0 & 1 & \big| & -1 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+r &= 3 \\
+s &= 0 \\
+t &= -1 \\
+\end{aligned}
+$$
+
+--- 
+### 52)
+$$
+\begin{bmatrix}
+1 & 1 & -5 & \big| & 11 \\
+-1 & -2 & -3 & \big| & 7 \\
+6 & -5 & 0 & \big| & 28 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 + R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -5 & \big| & 11 \\
+0 & -1 & -8 & \big| & 18 \\
+6 & -5 & 0 & \big| & 28 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 - 6R_1 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -5 & \big| & 11 \\
+0 & -1 & -8 & \big| & 18 \\
+0 & -11 & 30 & \big| & -38 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad -R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 1 & -5 & \big| & 11 \\
+0 & 1 & 8 & \big| & -18 \\
+0 & -11 & 30 & \big| & -38 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 - R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & -13 & \big| & 29 \\
+0 & 1 & 8 & \big| & -18 \\
+0 & -11 & 30 & \big| & -38 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_3 + 11R_2 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & -13 & \big| & 29 \\
+0 & 1 & 8 & \big| & -18 \\
+0 & 0 & 118 & \big| & -236 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad \frac{1}{118}R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & -13 & \big| & 29 \\
+0 & 1 & 8 & \big| & -18 \\
+0 & 0 & 1 & \big| & -2 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_1 + 13R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 3 \\
+0 & 1 & 8 & \big| & -18 \\
+0 & 0 & 1 & \big| & -2 \\
+\end{bmatrix}
+$$
+
+$$
+\xrightarrow{\quad R_2 - 8R_3 \quad}
+$$
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & \big| & 3 \\
+0 & 1 & 0 & \big| & -2 \\
+0 & 0 & 1 & \big| & -2 \\
+\end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+x &= 3 \\
+y &= -2 \\
+z &= -2 \\
+\end{aligned}
+$$
+

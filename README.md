@@ -2530,3 +2530,980 @@ z &= -2 \\
 \end{aligned}
 $$
 
+---
+# Regla de Cramer
+
+### 53)
+$$
+\begin{cases}
+-3x - 3y + 3z = -12 \\
+5x + y - z = 8 \\
+2x = 2
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+-3 & -3 & 3 \\
+5 & 1 & -1 \\
+2 & 0 & 0 \\
+\hline
+-3 & -3 & 3 \\
+5 & 1 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(1)(0) + (5)(0)(3) + (2)(-3)(-1) = 0 + 0 + 6 = 6 \\
+\text{Diagonales secundarias} &= (3)(1)(2) + (-1)(0)(-3) + (0)(-3)(5) = 6 + 0 + 0 = 6 \\
+\Delta &= 6 - 6 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_x = \begin{vmatrix}
+-12 & -3 & 3 \\
+8 & 1 & -1 \\
+2 & 0 & 0 \\
+\hline
+-12 & -3 & 3 \\
+8 & 1 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-12)(1)(0) + (8)(0)(3) + (2)(-3)(-1) = 0 + 0 + 6 = 6 \\
+\text{Diagonales secundarias} &= (3)(1)(2) + (-1)(0)(-12) + (0)(-3)(8) = 6 + 0 + 0 = 6 \\
+\Delta_x &= 6 - 6 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_y = \begin{vmatrix}
+-3 & -12 & 3 \\
+5 & 8 & -1 \\
+2 & 2 & 0 \\
+\hline
+-3 & -12 & 3 \\
+5 & 8 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(8)(0) + (5)(2)(3) + (2)(-12)(-1) = 0 + 30 + 24 = 54 \\
+\text{Diagonales secundarias} &= (3)(8)(2) + (-1)(2)(-3) + (0)(-12)(5) = 48 + 6 + 0 = 54 \\
+\Delta_y &= 54 - 54 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_z = \begin{vmatrix}
+-3 & -3 & -12 \\
+5 & 1 & 8 \\
+2 & 0 & 2 \\
+\hline
+-3 & -3 & -12 \\
+5 & 1 & 8
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(1)(2) + (5)(0)(-12) + (2)(-3)(8) = -6 + 0 - 48 = -54 \\
+\text{Diagonales secundarias} &= (-12)(1)(2) + (8)(0)(-3) + (2)(-3)(5) = -24 + 0 - 30 = -54 \\
+\Delta_z &= -54 - (-54) = -54 + 54 = 0
+\end{aligned}
+$$
+
+$$
+\Delta = \Delta_x = \Delta_y = \Delta_z = 0 \quad \Rightarrow \quad \text{Infinitas soluciones}
+$$
+
+---
+
+### 54)
+$$
+\begin{cases}
+5b - 5c = 10 \\
+a - 2c = -13 \\
+-4a + 2b - 6c = 8
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+0 & 5 & -5 \\
+1 & 0 & -2 \\
+-4 & 2 & -6 \\
+\hline
+0 & 5 & -5 \\
+1 & 0 & -2
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (0)(0)(-6) + (1)(2)(-5) + (-4)(5)(-2) = 0 - 10 + 40 = 30 \\
+\text{Diagonales secundarias} &= (-5)(0)(-4) + (-2)(2)(0) + (-6)(5)(1) = 0 + 0 - 30 = -30 \\
+\Delta &= 30 - (-30) = 30 + 30 = 60
+\end{aligned}
+$$
+
+$$
+\Delta_a = \begin{vmatrix}
+10 & 5 & -5 \\
+-13 & 0 & -2 \\
+8 & 2 & -6 \\
+\hline
+10 & 5 & -5 \\
+-13 & 0 & -2
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (10)(0)(-6) + (-13)(2)(-5) + (8)(5)(-2) = 0 + 130 - 80 = 50 \\
+\text{Diagonales secundarias} &= (-5)(0)(8) + (-2)(2)(10) + (-6)(5)(-13) = 0 - 40 + 390 = 350 \\
+\Delta_a &= 50 - 350 = -300
+\end{aligned}
+$$
+
+$$
+\Delta_b = \begin{vmatrix}
+0 & 10 & -5 \\
+1 & -13 & -2 \\
+-4 & 8 & -6 \\
+\hline
+0 & 10 & -5 \\
+1 & -13 & -2
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (0)(-13)(-6) + (1)(8)(-5) + (-4)(10)(-2) = 0 - 40 + 80 = 40 \\
+\text{Diagonales secundarias} &= (-5)(-13)(-4) + (-2)(8)(0) + (-6)(10)(1) = -260 + 0 - 60 = -320 \\
+\Delta_b &= 40 - (-320) = 40 + 320 = 360
+\end{aligned}
+$$
+
+$$
+\Delta_c = \begin{vmatrix}
+0 & 5 & 10 \\
+1 & 0 & -13 \\
+-4 & 2 & 8 \\
+\hline
+0 & 5 & 10 \\
+1 & 0 & -13
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (0)(0)(8) + (1)(2)(10) + (-4)(5)(-13) = 0 + 20 + 260 = 280 \\
+\text{Diagonales secundarias} &= (10)(0)(-4) + (-13)(2)(0) + (8)(5)(1) = 0 + 0 + 40 = 40 \\
+\Delta_c &= 280 - 40 = 240
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= \frac{\Delta_a}{\Delta} = \frac{-300}{60} = -5 \\
+b &= \frac{\Delta_b}{\Delta} = \frac{360}{60} = 6 \\
+c &= \frac{\Delta_c}{\Delta} = \frac{240}{60} = 4 \\
+\end{aligned}
+$$
+
+---
+
+### 55)
+$$
+\begin{cases}
+x - z = 2 \\
+-4x + 6y = -10 \\
+-6x + 5y - z = -21
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+1 & 0 & -1 \\
+-4 & 6 & 0 \\
+-6 & 5 & -1 \\
+\hline
+1 & 0 & -1 \\
+-4 & 6 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (1)(6)(-1) + (-4)(5)(-1) + (-6)(0)(0) = -6 + 20 + 0 = 14 \\
+\text{Diagonales secundarias} &= (-1)(6)(-6) + (0)(5)(1) + (-1)(0)(-4) = 36 + 0 + 0 = 36 \\
+\Delta &= 14 - 36 = -22
+\end{aligned}
+$$
+
+$$
+\Delta_x = \begin{vmatrix}
+2 & 0 & -1 \\
+-10 & 6 & 0 \\
+-21 & 5 & -1 \\
+\hline
+2 & 0 & -1 \\
+-10 & 6 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (2)(6)(-1) + (-10)(5)(-1) + (-21)(0)(0) = -12 + 50 + 0 = 38 \\
+\text{Diagonales secundarias} &= (-1)(6)(-21) + (0)(5)(2) + (-1)(0)(-10) = 126 + 0 + 0 = 126 \\
+\Delta_x &= 38 - 126 = -88
+\end{aligned}
+$$
+
+$$
+\Delta_y = \begin{vmatrix}
+1 & 2 & -1 \\
+-4 & -10 & 0 \\
+-6 & -21 & -1 \\
+\hline
+1 & 2 & -1 \\
+-4 & -10 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (1)(-10)(-1) + (-4)(-21)(-1) + (-6)(2)(0) = 10 - 84 + 0 = -74 \\
+\text{Diagonales secundarias} &= (-1)(-10)(-6) + (0)(-21)(1) + (-1)(2)(-4) = -60 + 0 + 8 = -52 \\
+\Delta_y &= -74 - (-52) = -74 + 52 = -22
+\end{aligned}
+$$
+
+$$
+\Delta_z = \begin{vmatrix}
+1 & 0 & 2 \\
+-4 & 6 & -10 \\
+-6 & 5 & -21 \\
+\hline
+1 & 0 & 2 \\
+-4 & 6 & -10
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (1)(6)(-21) + (-4)(5)(2) + (-6)(0)(-10) = -126 - 40 + 0 = -166 \\
+\text{Diagonales secundarias} &= (2)(6)(-6) + (-10)(5)(1) + (-21)(0)(-4) = -72 - 50 + 0 = -122 \\
+\Delta_z &= -166 - (-122) = -166 + 122 = -44
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= \frac{\Delta_x}{\Delta} = \frac{-88}{-22} = 4 \\
+y &= \frac{\Delta_y}{\Delta} = \frac{-22}{-22} = 1 \\
+z &= \frac{\Delta_z}{\Delta} = \frac{-44}{-22} = 2 \\
+\end{aligned}
+$$
+
+---
+
+### 56)
+$$
+\begin{cases}
+4x - 6y + z = -3 \\
+2x = -6 \\
+3x - 4y - 2z = 5
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+4 & -6 & 1 \\
+2 & 0 & 0 \\
+3 & -4 & -2 \\
+\hline
+4 & -6 & 1 \\
+2 & 0 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (4)(0)(-2) + (2)(-4)(1) + (3)(-6)(0) = 0 - 8 + 0 = -8 \\
+\text{Diagonales secundarias} &= (1)(0)(3) + (0)(-4)(4) + (-2)(-6)(2) = 0 + 0 + 24 = 24 \\
+\Delta &= -8 - 24 = -32
+\end{aligned}
+$$
+
+$$
+\Delta_x = \begin{vmatrix}
+-3 & -6 & 1 \\
+-6 & 0 & 0 \\
+5 & -4 & -2 \\
+\hline
+-3 & -6 & 1 \\
+-6 & 0 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(0)(-2) + (-6)(-4)(1) + (5)(-6)(0) = 0 + 24 + 0 = 24 \\
+\text{Diagonales secundarias} &= (1)(0)(5) + (0)(-4)(-3) + (-2)(-6)(-6) = 0 + 0 - 72 = -72 \\
+\Delta_x &= 24 - (-72) = 24 + 72 = 96
+\end{aligned}
+$$
+
+$$
+\Delta_y = \begin{vmatrix}
+4 & -3 & 1 \\
+2 & -6 & 0 \\
+3 & 5 & -2 \\
+\hline
+4 & -3 & 1 \\
+2 & -6 & 0
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (4)(-6)(-2) + (2)(5)(1) + (3)(-3)(0) = 48 + 10 + 0 = 58 \\
+\text{Diagonales secundarias} &= (1)(-6)(3) + (0)(5)(4) + (-2)(-3)(2) = -18 + 0 + 12 = -6 \\
+\Delta_y &= 58 - (-6) = 58 + 6 = 64
+\end{aligned}
+$$
+
+$$
+\Delta_z = \begin{vmatrix}
+4 & -6 & -3 \\
+2 & 0 & -6 \\
+3 & -4 & 5 \\
+\hline
+4 & -6 & -3 \\
+2 & 0 & -6
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (4)(0)(5) + (2)(-4)(-3) + (3)(-6)(-6) = 0 + 24 + 108 = 132 \\
+\text{Diagonales secundarias} &= (-3)(0)(3) + (-6)(-4)(4) + (5)(-6)(2) = 0 + 96 - 60 = 36 \\
+\Delta_z &= 132 - 36 = 96
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= \frac{\Delta_x}{\Delta} = \frac{96}{-32} = -3 \\
+y &= \frac{\Delta_y}{\Delta} = \frac{64}{-32} = -2 \\
+z &= \frac{\Delta_z}{\Delta} = \frac{96}{-32} = -3 \\
+\end{aligned}
+$$
+
+---
+
+### 57)
+$$
+\begin{cases}
+-x + 2y - 5z = 26 \\
+-x - 4y + z = -16 \\
+-y + z = -7
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+-1 & 2 & -5 \\
+-1 & -4 & 1 \\
+0 & -1 & 1 \\
+\hline
+-1 & 2 & -5 \\
+-1 & -4 & 1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-1)(-4)(1) + (-1)(-1)(-5) + (0)(2)(1) = 4 - 5 + 0 = -1 \\
+\text{Diagonales secundarias} &= (-5)(-4)(0) + (1)(-1)(-1) + (1)(2)(-1) = 0 + 1 - 2 = -1 \\
+\Delta &= -1 - (-1) = -1 + 1 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_x = \begin{vmatrix}
+26 & 2 & -5 \\
+-16 & -4 & 1 \\
+-7 & -1 & 1 \\
+\hline
+26 & 2 & -5 \\
+-16 & -4 & 1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (26)(-4)(1) + (-16)(-1)(-5) + (-7)(2)(1) = -104 - 80 - 14 = -198 \\
+\text{Diagonales secundarias} &= (-5)(-4)(-7) + (1)(-1)(26) + (1)(2)(-16) = -140 - 26 - 32 = -198 \\
+\Delta_x &= -198 - (-198) = -198 + 198 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_y = \begin{vmatrix}
+-1 & 26 & -5 \\
+-1 & -16 & 1 \\
+0 & -7 & 1 \\
+\hline
+-1 & 26 & -5 \\
+-1 & -16 & 1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-1)(-16)(1) + (-1)(-7)(-5) + (0)(26)(1) = 16 - 35 + 0 = -19 \\
+\text{Diagonales secundarias} &= (-5)(-16)(0) + (1)(-7)(-1) + (1)(26)(-1) = 0 + 7 - 26 = -19 \\
+\Delta_y &= -19 - (-19) = -19 + 19 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_z = \begin{vmatrix}
+-1 & 2 & 26 \\
+-1 & -4 & -16 \\
+0 & -1 & -7 \\
+\hline
+-1 & 2 & 26 \\
+-1 & -4 & -16
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-1)(-4)(-7) + (-1)(-1)(26) + (0)(2)(-16) = -28 + 26 + 0 = -2 \\
+\text{Diagonales secundarias} &= (26)(-4)(0) + (-16)(-1)(-1) + (-7)(2)(-1) = 0 - 16 + 14 = -2 \\
+\Delta_z &= -2 - (-2) = -2 + 2 = 0
+\end{aligned}
+$$
+
+$$
+\Delta = \Delta_x = \Delta_y = \Delta_z = 0 \quad \Rightarrow \quad \text{Infinitas soluciones}
+$$
+
+---
+
+### 58)
+$$
+\begin{cases}
+-3x - 5y - z = 11 \\
+-4z = -12 \\
+5x - y + z = 17
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+-3 & -5 & -1 \\
+0 & 0 & -4 \\
+5 & -1 & 1 \\
+\hline
+-3 & -5 & -1 \\
+0 & 0 & -4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(0)(1) + (0)(-1)(-1) + (5)(-5)(-4) = 0 + 0 + 100 = 100 \\
+\text{Diagonales secundarias} &= (-1)(0)(5) + (-4)(-1)(-3) + (1)(-5)(0) = 0 - 12 + 0 = -12 \\
+\Delta &= 100 - (-12) = 100 + 12 = 112
+\end{aligned}
+$$
+
+$$
+\Delta_x = \begin{vmatrix}
+11 & -5 & -1 \\
+-12 & 0 & -4 \\
+17 & -1 & 1 \\
+\hline
+11 & -5 & -1 \\
+-12 & 0 & -4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (11)(0)(1) + (-12)(-1)(-1) + (17)(-5)(-4) = 0 - 12 + 340 = 328 \\
+\text{Diagonales secundarias} &= (-1)(0)(17) + (-4)(-1)(11) + (1)(-5)(-12) = 0 + 44 + 60 = 104 \\
+\Delta_x &= 328 - 104 = 224
+\end{aligned}
+$$
+
+$$
+\Delta_y = \begin{vmatrix}
+-3 & 11 & -1 \\
+0 & -12 & -4 \\
+5 & 17 & 1 \\
+\hline
+-3 & 11 & -1 \\
+0 & -12 & -4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(-12)(1) + (0)(17)(-1) + (5)(11)(-4) = 36 + 0 - 220 = -184 \\
+\text{Diagonales secundarias} &= (-1)(-12)(5) + (-4)(17)(-3) + (1)(11)(0) = 60 + 204 + 0 = 264 \\
+\Delta_y &= -184 - 264 = -448
+\end{aligned}
+$$
+
+$$
+\Delta_z = \begin{vmatrix}
+-3 & -5 & 11 \\
+0 & 0 & -12 \\
+5 & -1 & 17 \\
+\hline
+-3 & -5 & 11 \\
+0 & 0 & -12
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-3)(0)(17) + (0)(-1)(11) + (5)(-5)(-12) = 0 + 0 + 300 = 300 \\
+\text{Diagonales secundarias} &= (11)(0)(5) + (-12)(-1)(-3) + (17)(-5)(0) = 0 - 36 + 0 = -36 \\
+\Delta_z &= 300 - (-36) = 300 + 36 = 336
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+x &= \frac{\Delta_x}{\Delta} = \frac{224}{112} = 2 \\
+y &= \frac{\Delta_y}{\Delta} = \frac{-448}{112} = -4 \\
+z &= \frac{\Delta_z}{\Delta} = \frac{336}{112} = 3 \\
+\end{aligned}
+$$
+
+---
+
+### 59)
+$$
+\begin{cases}
+-6r + s - 3t = -2 \\
+3r - t = -15 \\
+6r - 5s = -8
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+-6 & 1 & -3 \\
+3 & 0 & -1 \\
+6 & -5 & 0 \\
+\hline
+-6 & 1 & -3 \\
+3 & 0 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-6)(0)(0) + (3)(-5)(-3) + (6)(1)(-1) = 0 + 45 - 6 = 39 \\
+\text{Diagonales secundarias} &= (-3)(0)(6) + (-1)(-5)(-6) + (0)(1)(3) = 0 - 30 + 0 = -30 \\
+\Delta &= 39 - (-30) = 39 + 30 = 69
+\end{aligned}
+$$
+
+$$
+\Delta_r = \begin{vmatrix}
+-2 & 1 & -3 \\
+-15 & 0 & -1 \\
+-8 & -5 & 0 \\
+\hline
+-2 & 1 & -3 \\
+-15 & 0 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-2)(0)(0) + (-15)(-5)(-3) + (-8)(1)(-1) = 0 - 225 + 8 = -217 \\
+\text{Diagonales secundarias} &= (-3)(0)(-8) + (-1)(-5)(-2) + (0)(1)(-15) = 0 - 10 + 0 = -10 \\
+\Delta_r &= -217 - (-10) = -217 + 10 = -207
+\end{aligned}
+$$
+
+$$
+\Delta_s = \begin{vmatrix}
+-6 & -2 & -3 \\
+3 & -15 & -1 \\
+6 & -8 & 0 \\
+\hline
+-6 & -2 & -3 \\
+3 & -15 & -1
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-6)(-15)(0) + (3)(-8)(-3) + (6)(-2)(-1) = 0 + 72 + 12 = 84 \\
+\text{Diagonales secundarias} &= (-3)(-15)(6) + (-1)(-8)(-6) + (0)(-2)(3) = 270 - 48 + 0 = 222 \\
+\Delta_s &= 84 - 222 = -138
+\end{aligned}
+$$
+
+$$
+\Delta_t = \begin{vmatrix}
+-6 & 1 & -2 \\
+3 & 0 & -15 \\
+6 & -5 & -8 \\
+\hline
+-6 & 1 & -2 \\
+3 & 0 & -15
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-6)(0)(-8) + (3)(-5)(-2) + (6)(1)(-15) = 0 + 30 - 90 = -60 \\
+\text{Diagonales secundarias} &= (-2)(0)(6) + (-15)(-5)(-6) + (-8)(1)(3) = 0 - 450 - 24 = -474 \\
+\Delta_t &= -60 - (-474) = -60 + 474 = 414
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+r &= \frac{\Delta_r}{\Delta} = \frac{-207}{69} = -3 \\
+s &= \frac{\Delta_s}{\Delta} = \frac{-138}{69} = -2 \\
+t &= \frac{\Delta_t}{\Delta} = \frac{414}{69} = 6 \\
+\end{aligned}
+$$
+
+---
+
+### 60)
+$$
+\begin{cases}
+5a + 4b = -16 \\
+2a + 4b + 4c = -24 \\
+6a + c = -2
+\end{cases}
+$$
+
+$$
+\Delta = \begin{vmatrix}
+5 & 4 & 0 \\
+2 & 4 & 4 \\
+6 & 0 & 1 \\
+\hline
+5 & 4 & 0 \\
+2 & 4 & 4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (5)(4)(1) + (2)(0)(0) + (6)(4)(4) = 20 + 0 + 96 = 116 \\
+\text{Diagonales secundarias} &= (0)(4)(6) + (4)(0)(5) + (1)(4)(2) = 0 + 0 + 8 = 8 \\
+\Delta &= 116 - 8 = 108
+\end{aligned}
+$$
+
+$$
+\Delta_a = \begin{vmatrix}
+-16 & 4 & 0 \\
+-24 & 4 & 4 \\
+-2 & 0 & 1 \\
+\hline
+-16 & 4 & 0 \\
+-24 & 4 & 4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (-16)(4)(1) + (-24)(0)(0) + (-2)(4)(4) = -64 + 0 - 32 = -96 \\
+\text{Diagonales secundarias} &= (0)(4)(-2) + (4)(0)(-16) + (1)(4)(-24) = 0 + 0 - 96 = -96 \\
+\Delta_a &= -96 - (-96) = -96 + 96 = 0
+\end{aligned}
+$$
+
+$$
+\Delta_b = \begin{vmatrix}
+5 & -16 & 0 \\
+2 & -24 & 4 \\
+6 & -2 & 1 \\
+\hline
+5 & -16 & 0 \\
+2 & -24 & 4
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (5)(-24)(1) + (2)(-2)(0) + (6)(-16)(4) = -120 + 0 - 384 = -504 \\
+\text{Diagonales secundarias} &= (0)(-24)(6) + (4)(-2)(5) + (1)(-16)(2) = 0 - 40 - 32 = -72 \\
+\Delta_b &= -504 - (-72) = -504 + 72 = -432
+\end{aligned}
+$$
+
+$$
+\Delta_c = \begin{vmatrix}
+5 & 4 & -16 \\
+2 & 4 & -24 \\
+6 & 0 & -2 \\
+\hline
+5 & 4 & -16 \\
+2 & 4 & -24
+\end{vmatrix}
+$$
+
+$$
+\begin{aligned}
+\text{Diagonales principales} &= (5)(4)(-2) + (2)(0)(-16) + (6)(4)(-24) = -40 + 0 - 576 = -616 \\
+\text{Diagonales secundarias} &= (-16)(4)(6) + (-24)(0)(5) + (-2)(4)(2) = -384 + 0 - 16 = -400 \\
+\Delta_c &= -616 - (-400) = -616 + 400 = -216
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+a &= \frac{\Delta_a}{\Delta} = \frac{0}{108} = 0 \\
+b &= \frac{\Delta_b}{\Delta} = \frac{-432}{108} = -4 \\
+c &= \frac{\Delta_c}{\Delta} = \frac{-216}{108} = -2 \\
+\end{aligned}
+$$
+
+---
+
+# Ecuaciones matriciales
+
+### 61)
+$$
+\begin{bmatrix} 0 & 0 \\ 5 & -5 \end{bmatrix} X - \begin{bmatrix} 6 \\ 2 \end{bmatrix} = \begin{bmatrix} -6 \\ 8 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} 0 & 0 \\ 5 & -5 \end{bmatrix} X &= \begin{bmatrix} -6 \\ 8 \end{bmatrix} + \begin{bmatrix} 6 \\ 2 \end{bmatrix} = \begin{bmatrix} 0 \\ 10 \end{bmatrix} \\
+AX &= B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(0)(-5) - (0)(5)} \begin{bmatrix} -5 & 0 \\ -5 & 0 \end{bmatrix} = \frac{1}{0} \begin{bmatrix} -5 & 0 \\ -5 & 0 \end{bmatrix} \quad (\text{no existe } A^{-1})
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} 0 & 0 \\ 5 & -5 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \end{bmatrix} &= \begin{bmatrix} 0 \\ 10 \end{bmatrix} \\
+5x_1 - 5x_2 &= 10 \Rightarrow x_1 - x_2 = 2
+\end{aligned}
+$$
+
+$$
+X = \begin{bmatrix} 2 + t \\ t \end{bmatrix}, \quad t \in \mathbb{R} \quad (\text{infinitas soluciones})
+$$
+
+---
+
+### 62)
+$$
+\begin{bmatrix} 10 & 5 \\ 2 & 0 \end{bmatrix} Z + \begin{bmatrix} -1 & 1 \\ -2 & -7 \end{bmatrix} = \begin{bmatrix} 29 & 16 \\ 14 & -7 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} 10 & 5 \\ 2 & 0 \end{bmatrix} Z &= \begin{bmatrix} 29 & 16 \\ 14 & -7 \end{bmatrix} - \begin{bmatrix} -1 & 1 \\ -2 & -7 \end{bmatrix} = \begin{bmatrix} 30 & 15 \\ 16 & 0 \end{bmatrix} \\
+AZ &= B \\
+A^{-1}AZ &= A^{-1}B \\
+Z &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(10)(0) - (5)(2)} \begin{bmatrix} 0 & -5 \\ -2 & 10 \end{bmatrix} = -\frac{1}{10} \begin{bmatrix} 0 & -5 \\ -2 & 10 \end{bmatrix} = \begin{bmatrix} 0 & \frac{1}{2} \\ \frac{1}{5} & -1 \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+Z = \begin{bmatrix} 0 & \frac{1}{2} \\ \frac{1}{5} & -1 \end{bmatrix} \begin{bmatrix} 30 & 15 \\ 16 & 0 \end{bmatrix} = \begin{bmatrix} 0 + 8 & 0 + 0 \\ 6 - 16 & 3 + 0 \end{bmatrix} = \begin{bmatrix} 8 & 0 \\ -10 & 3 \end{bmatrix}
+$$
+
+---
+
+### 63)
+$$
+\begin{bmatrix} 6 \\ 0 \end{bmatrix} = \begin{bmatrix} -3 & -2 \\ 7 & 8 \end{bmatrix} C + \begin{bmatrix} 5 \\ -11 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} -3 & -2 \\ 7 & 8 \end{bmatrix} C &= \begin{bmatrix} 6 \\ 0 \end{bmatrix} - \begin{bmatrix} 5 \\ -11 \end{bmatrix} = \begin{bmatrix} 1 \\ 11 \end{bmatrix} \\
+AC &= B \\
+A^{-1}AC &= A^{-1}B \\
+C &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(-3)(8) - (-2)(7)} \begin{bmatrix} 8 & 2 \\ -7 & -3 \end{bmatrix} = -\frac{1}{10} \begin{bmatrix} 8 & 2 \\ -7 & -3 \end{bmatrix} = \begin{bmatrix} -\frac{4}{5} & -\frac{1}{5} \\ \frac{7}{10} & \frac{3}{10} \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+C = \begin{bmatrix} -\frac{4}{5} & -\frac{1}{5} \\ \frac{7}{10} & \frac{3}{10} \end{bmatrix} \begin{bmatrix} 1 \\ 11 \end{bmatrix} = \begin{bmatrix} -\frac{4}{5} - \frac{11}{5} \\ \frac{7}{10} + \frac{33}{10} \end{bmatrix} = \begin{bmatrix} -3 \\ 4 \end{bmatrix}
+$$
+
+---
+
+### 64)
+$$
+\begin{bmatrix} 6 & -37 \\ -4 & -47 \end{bmatrix} = \begin{bmatrix} 11 & -2 \\ 5 & -2 \end{bmatrix} - \left( \begin{bmatrix} -2 & 3 \\ -3 & 3 \end{bmatrix} Y \right)
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} -2 & 3 \\ -3 & 3 \end{bmatrix} Y &= \begin{bmatrix} 11 & -2 \\ 5 & -2 \end{bmatrix} - \begin{bmatrix} 6 & -37 \\ -4 & -47 \end{bmatrix} = \begin{bmatrix} 5 & 35 \\ 9 & 45 \end{bmatrix} \\
+AY &= B \\
+A^{-1}AY &= A^{-1}B \\
+Y &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(-2)(3) - (3)(-3)} \begin{bmatrix} 3 & -3 \\ 3 & -2 \end{bmatrix} = \frac{1}{3} \begin{bmatrix} 3 & -3 \\ 3 & -2 \end{bmatrix} = \begin{bmatrix} 1 & -1 \\ 1 & -\frac{2}{3} \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+Y = \begin{bmatrix} 1 & -1 \\ 1 & -\frac{2}{3} \end{bmatrix} \begin{bmatrix} 5 & 35 \\ 9 & 45 \end{bmatrix} = \begin{bmatrix} 5 - 9 & 35 - 45 \\ 5 - 6 & 35 - 30 \end{bmatrix} = \begin{bmatrix} -4 & -10 \\ -1 & 5 \end{bmatrix}
+$$
+
+---
+
+### 65)
+$$
+\begin{bmatrix} -23 & -5 \\ 31 & -5 \end{bmatrix} = \begin{bmatrix} -2 & 5 \\ 2 & -6 \end{bmatrix} C - \begin{bmatrix} -3 & -2 \\ 3 & 9 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} -2 & 5 \\ 2 & -6 \end{bmatrix} C &= \begin{bmatrix} -23 & -5 \\ 31 & -5 \end{bmatrix} + \begin{bmatrix} -3 & -2 \\ 3 & 9 \end{bmatrix} = \begin{bmatrix} -26 & -7 \\ 34 & 4 \end{bmatrix} \\
+AC &= B \\
+A^{-1}AC &= A^{-1}B \\
+C &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(-2)(-6) - (5)(2)} \begin{bmatrix} -6 & -5 \\ -2 & -2 \end{bmatrix} = \frac{1}{2} \begin{bmatrix} -6 & -5 \\ -2 & -2 \end{bmatrix} = \begin{bmatrix} -3 & -\frac{5}{2} \\ -1 & -1 \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+C = \begin{bmatrix} -3 & -\frac{5}{2} \\ -1 & -1 \end{bmatrix} \begin{bmatrix} -26 & -7 \\ 34 & 4 \end{bmatrix} = \begin{bmatrix} 78 - 85 & 21 - 10 \\ 26 - 34 & 7 - 4 \end{bmatrix} = \begin{bmatrix} -7 & 11 \\ -8 & 3 \end{bmatrix}
+$$
+
+---
+
+### 66)
+$$
+\begin{bmatrix} 11 & 9 \\ 4 & -8 \end{bmatrix} + \begin{bmatrix} 2 & 6 \\ -1 & -1 \end{bmatrix} X = \begin{bmatrix} 1 & -13 \\ 7 & -5 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} 2 & 6 \\ -1 & -1 \end{bmatrix} X &= \begin{bmatrix} 1 & -13 \\ 7 & -5 \end{bmatrix} - \begin{bmatrix} 11 & 9 \\ 4 & -8 \end{bmatrix} = \begin{bmatrix} -10 & -22 \\ 3 & 3 \end{bmatrix} \\
+AX &= B \\
+A^{-1}AX &= A^{-1}B \\
+X &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(2)(-1) - (6)(-1)} \begin{bmatrix} -1 & -6 \\ 1 & 2 \end{bmatrix} = \frac{1}{4} \begin{bmatrix} -1 & -6 \\ 1 & 2 \end{bmatrix} = \begin{bmatrix} -\frac{1}{4} & -\frac{3}{2} \\ \frac{1}{4} & \frac{1}{2} \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+X = \begin{bmatrix} -\frac{1}{4} & -\frac{3}{2} \\ \frac{1}{4} & \frac{1}{2} \end{bmatrix} \begin{bmatrix} -10 & -22 \\ 3 & 3 \end{bmatrix} = \begin{bmatrix} \frac{5}{2} - \frac{9}{2} & \frac{11}{2} - \frac{9}{2} \\ -\frac{5}{2} + \frac{3}{2} & -\frac{11}{2} + \frac{3}{2} \end{bmatrix} = \begin{bmatrix} -2 & 1 \\ -1 & -4 \end{bmatrix}
+$$
+
+---
+
+### 67)
+$$
+\begin{bmatrix} -25 \\ -9 \end{bmatrix} = \begin{bmatrix} -2 \\ 10 \end{bmatrix} + \begin{bmatrix} -4 & -11 \\ -2 & -7 \end{bmatrix} Y
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} -4 & -11 \\ -2 & -7 \end{bmatrix} Y &= \begin{bmatrix} -25 \\ -9 \end{bmatrix} - \begin{bmatrix} -2 \\ 10 \end{bmatrix} = \begin{bmatrix} -23 \\ -19 \end{bmatrix} \\
+AY &= B \\
+A^{-1}AY &= A^{-1}B \\
+Y &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(-4)(-7) - (-11)(-2)} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} = \frac{1}{6} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} = \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+Y = \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix} \begin{bmatrix} -23 \\ -19 \end{bmatrix} = \begin{bmatrix} \frac{161}{6} - \frac{209}{6} \\ -\frac{23}{3} + \frac{38}{3} \end{bmatrix} = \begin{bmatrix} -8 \\ 5 \end{bmatrix}
+$$
+
+---
+
+### 68)
+$$
+\begin{bmatrix} 0 \\ -4 \end{bmatrix} - \left( \begin{bmatrix} 3 & 2 \\ 1 & 3 \end{bmatrix} X \right) = \begin{bmatrix} 9 \\ 6 \end{bmatrix}
+$$
+
+$$
+\begin{aligned}
+\begin{bmatrix} 3 & 2 \\ 1 & 3 \end{bmatrix} X &= \begin{bmatrix} 0 \\ -4 \end{bmatrix} - \begin{bmatrix} 9 \\ 6 \end{bmatrix} = \begin{bmatrix} -9 \\ -10 \end{bmatrix} \\
+AX &= B \\
+A^{-1}AX &= A^{-1}B \\
+X &= A^{-1}B
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
+A^{-1} &= \frac{1}{(3)(3) - (2)(1)} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} = \frac{1}{7} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} = \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix}
+\end{aligned}
+$$
+
+$$
+X = \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix} \begin{bmatrix} -9 \\ -10 \end{bmatrix} = \begin{bmatrix} -\frac{27}{7} + \frac{20}{7} \\ \frac{9}{7} - \frac{30}{7} \end{bmatrix} = \begin{bmatrix} -1 \\ -3 \end{bmatrix}
+$$
+```[cite: 1, 2, 3, 5, 8]
+

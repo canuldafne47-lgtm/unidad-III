@@ -1639,7 +1639,7 @@ $$
 $$
 
 $$
-0 = -33 \quad \Rightarrow \quad \text{ (sin solución)}
+0 = -33 \quad \Rightarrow \quad \text{ sin solución }
 $$
 
 ---

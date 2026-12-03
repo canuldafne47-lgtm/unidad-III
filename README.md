@@ -1639,7 +1639,7 @@ $$
 $$
 
 $$
-0 = -33 \quad \Rightarrow \quad \text{Sistema incompatible (sin solución)}
+0 = -33 \quad \Rightarrow \quad \text{ (sin solución)}
 $$
 
 ---
@@ -2337,7 +2337,7 @@ $$
 $$
 
 $$
-\xrightarrow{\quad R_2 \leftrightarrow R_3 \quad}
+\xrightarrow{\quad R_2 \leftrightarrow R_3 \quad} 
 $$
 
 $$

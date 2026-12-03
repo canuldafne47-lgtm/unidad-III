@@ -3454,7 +3454,7 @@ $$
 
 ---
 
-### 67)
+## 67)
 $$
 \begin{bmatrix} -25 \\ -9 \end{bmatrix} = \begin{bmatrix} -2 \\ 10 \end{bmatrix} + \begin{bmatrix} -4 & -11 \\ -2 & -7 \end{bmatrix} Y
 $$
@@ -3471,17 +3471,21 @@ $$
 $$
 \begin{aligned}
 A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
-A^{-1} &= \frac{1}{(-4)(-7) - (-11)(-2)} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} = \frac{1}{6} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} = \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix}
+A^{-1} &= \frac{1}{(-4)(-7) - (-11)(-2)} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} \\
+&= \frac{1}{6} \begin{bmatrix} -7 & 11 \\ 2 & -4 \end{bmatrix} = \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix}
 \end{aligned}
 $$
 
 $$
-Y = \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix} \begin{bmatrix} -23 \\ -19 \end{bmatrix} = \begin{bmatrix} \frac{161}{6} - \frac{209}{6} \\ -\frac{23}{3} + \frac{38}{3} \end{bmatrix} = \begin{bmatrix} -8 \\ 5 \end{bmatrix}
+\begin{aligned}
+Y &= \begin{bmatrix} -\frac{7}{6} & \frac{11}{6} \\ \frac{1}{3} & -\frac{2}{3} \end{bmatrix} \begin{bmatrix} -23 \\ -19 \end{bmatrix} \\
+&= \begin{bmatrix} \frac{161}{6} - \frac{209}{6} \\ -\frac{23}{3} + \frac{38}{3} \end{bmatrix} = \begin{bmatrix} -8 \\ 5 \end{bmatrix}
+\end{aligned}
 $$
 
 ---
 
-### 68)
+## 68)
 $$
 \begin{bmatrix} 0 \\ -4 \end{bmatrix} - \left( \begin{bmatrix} 3 & 2 \\ 1 & 3 \end{bmatrix} X \right) = \begin{bmatrix} 9 \\ 6 \end{bmatrix}
 $$
@@ -3498,12 +3502,14 @@ $$
 $$
 \begin{aligned}
 A^{-1} &= \frac{1}{ad - bc} \begin{bmatrix} d & -b \\ -c & a \end{bmatrix} \\
-A^{-1} &= \frac{1}{(3)(3) - (2)(1)} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} = \frac{1}{7} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} = \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix}
+A^{-1} &= \frac{1}{(3)(3) - (2)(1)} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} \\
+&= \frac{1}{7} \begin{bmatrix} 3 & -2 \\ -1 & 3 \end{bmatrix} = \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix}
 \end{aligned}
 $$
 
 $$
-X = \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix} \begin{bmatrix} -9 \\ -10 \end{bmatrix} = \begin{bmatrix} -\frac{27}{7} + \frac{20}{7} \\ \frac{9}{7} - \frac{30}{7} \end{bmatrix} = \begin{bmatrix} -1 \\ -3 \end{bmatrix}
+\begin{aligned}
+X &= \begin{bmatrix} \frac{3}{7} & -\frac{2}{7} \\ -\frac{1}{7} & \frac{3}{7} \end{bmatrix} \begin{bmatrix} -9 \\ -10 \end{bmatrix} \\
+&= \begin{bmatrix} -\frac{27}{7} + \frac{20}{7} \\ \frac{9}{7} - \frac{30}{7} \end{bmatrix} = \begin{bmatrix} -1 \\ -3 \end{bmatrix}
+\end{aligned}
 $$
-```[cite: 1, 2, 3, 5, 8]
-
